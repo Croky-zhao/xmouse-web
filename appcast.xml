@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>XMouse</title>
+        <link>https://xmouse.top/</link>
+        <language>zh-CN</language>
+        <sparkle:bundleIdentifier>com.Corky.XMouse</sparkle:bundleIdentifier>
+        <item>
+            <title>1.1</title>
+            <pubDate>Fri, 18 Dec 2026 02:38:38 -0800</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://xmouse.top/download/XMouse-1.1-2.dmg" length="3798385" type="application/octet-stream" sparkle:edSignature="U/BrtN0SidL2oZOfWfNEmfEJqYSdof8KZcX2+ZGCP+Pht73e95s424KQkYN9i6yHnXMGAY9y0i6kOkxmhUKgAw=="/>
+        </item>
+    </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: 7RFrzndcY4+Q2R+v5DM0xojcejbsM/403DTcMTzG6AC137wkfQ2+f7Z97KllinemtGW+XiEZdHh5U6Tz9ltbAw==
+length: 1162
+-->
