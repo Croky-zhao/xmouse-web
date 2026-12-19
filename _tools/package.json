@@ -1,0 +1,11 @@
+{
+  "name": "xmouse-site-tools",
+  "private": true,
+  "scripts": {
+    "build": "node render-legal.mjs",
+    "test": "node render-legal.mjs --check"
+  },
+  "dependencies": {
+    "marked": "17.0.6"
+  }
+}

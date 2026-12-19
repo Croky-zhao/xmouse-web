@@ -8,9 +8,10 @@ XMouse macOS 应用的官方介绍站，托管在 GitHub Pages 上。
 |------|------|
 | `index.html` | 首页（介绍、功能、定价、下载） |
 | `contact/wechat.png` | XMouse 1.1.3 起「遇到问题」弹窗读取的微信联系二维码 |
-| `privacy.html` | 隐私政策展示页（运行时加载 PRIVACY_POLICY.md 渲染） |
-| `terms.html` | 用户协议展示页（运行时加载 TERMS_OF_SERVICE.md 渲染） |
-| `PRIVACY_POLICY.md` | 隐私政策源文件（**只改这一份，HTML 自动生效**） |
+| `privacy.html` | 发布前生成的静态隐私政策 |
+| `terms.html` | 发布前生成的静态用户协议 |
+| `_tools/` | 本地生成和检查页面的脚本与模板 |
+| `PRIVACY_POLICY.md` | 隐私政策源文件 |
 | `TERMS_OF_SERVICE.md` | 用户协议源文件 |
 | `CNAME` | GitHub Pages 自定义域名配置（绑 xmouse.top） |
 
@@ -36,14 +37,19 @@ XMouse macOS 应用的官方介绍站，托管在 GitHub Pages 上。
 ## 更新内容
 
 - 更换微信联系二维码时，用新 PNG 覆盖 `contact/wechat.png` 并发布到原路径。保留二维码周围的白边，文件不超过 2 MiB，宽高各不超过 2048 像素。图片中应只有一个微信联系码，内容为 `u.wechat.com` 或 `weixin.qq.com` 的 HTTPS 链接。发布后核对 [线上图片](https://xmouse.top/contact/wechat.png) 并用微信扫码确认联系人。客户端每次打开弹窗时检查，失败时保留上次有效图片或随应用打包的备用码。
-- 改首页文案/样式：编辑 `index.html`，commit + push
-- 改隐私政策：编辑 `PRIVACY_POLICY.md`，commit + push（HTML 自动重新渲染）
-- 改用户协议：编辑 `TERMS_OF_SERVICE.md`，同上
+- 首页样式内嵌在 `index.html`。保留无需脚本即可使用的下载链接，不预取安装包。
+- 发布新版时，先推送已签名的版本化 DMG。更新首页两处主链接、版本号和备用链接。备用链接指向本仓库已包含该文件的完整提交号，避免旧页面下载到其他版本。核对主、备下载内容与签名安装包逐字节一致后再切换更新清单。
+- 修改 `PRIVACY_POLICY.md`、`TERMS_OF_SERVICE.md` 或 `_tools/legal.html` 后，用 Node.js 20 或更高版本在仓库根目录运行以下命令，并将生成的 HTML 一起提交。网站运行时无需 Node.js。
+
+```sh
+npm --prefix _tools ci --ignore-scripts
+npm --prefix _tools run build
+npm --prefix _tools test
+```
 
 ## 待办
 
 - [ ] 替换首页 Hero 区的截图占位为真实 App 截图
-- [ ] 替换下载按钮的 `href="#"` 为真实 .dmg 下载链接（App 打包后）
 - [ ] 同步 PRIVACY_POLICY.md 和 TERMS_OF_SERVICE.md 与 XMouse-backend/docs/legal/ 保持一致
 
 ## 协议同步
