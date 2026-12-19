@@ -7,6 +7,7 @@ XMouse macOS 应用的官方介绍站，托管在 GitHub Pages 上。
 | 文件 | 作用 |
 |------|------|
 | `index.html` | 首页（介绍、功能、定价、下载） |
+| `contact/wechat.png` | XMouse 1.1.3 起「遇到问题」弹窗读取的微信联系二维码 |
 | `privacy.html` | 隐私政策展示页（运行时加载 PRIVACY_POLICY.md 渲染） |
 | `terms.html` | 用户协议展示页（运行时加载 TERMS_OF_SERVICE.md 渲染） |
 | `PRIVACY_POLICY.md` | 隐私政策源文件（**只改这一份，HTML 自动生效**） |
@@ -34,6 +35,7 @@ XMouse macOS 应用的官方介绍站，托管在 GitHub Pages 上。
 
 ## 更新内容
 
+- 更换微信联系二维码时，用新 PNG 覆盖 `contact/wechat.png` 并发布到原路径。保留二维码周围的白边，文件不超过 2 MiB，宽高各不超过 2048 像素。图片中应只有一个微信联系码，内容为 `u.wechat.com` 或 `weixin.qq.com` 的 HTTPS 链接。发布后核对 [线上图片](https://xmouse.top/contact/wechat.png) 并用微信扫码确认联系人。客户端每次打开弹窗时检查，失败时保留上次有效图片或随应用打包的备用码。
 - 改首页文案/样式：编辑 `index.html`，commit + push
 - 改隐私政策：编辑 `PRIVACY_POLICY.md`，commit + push（HTML 自动重新渲染）
 - 改用户协议：编辑 `TERMS_OF_SERVICE.md`，同上

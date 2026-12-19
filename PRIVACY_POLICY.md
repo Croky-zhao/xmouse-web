@@ -27,7 +27,7 @@ XMouse（以下简称"本软件"）由 芝芝信息技术工作室 开发和运�
 |--------|---------|------|
 | **会员状态**（免费 / 永久会员 / 年卡会员） | 你购买成功后系统生成 | 控制 Pro 鼠标样式的解锁 |
 | **登录时间** | 每次登录时记录 | 安全审计 |
-| **网络请求信息**（IP 地址、客户端版本等） | 访问官网、获取样式、检查和下载更新时 | 由网站托管服务商处理，用于响应请求和保障服务安全 |
+| **网络请求信息**（IP 地址、客户端版本等） | 访问官网、获取样式、打开「遇到问题」获取联系二维码、检查和下载更新时 | 由网站托管服务商处理，用于响应请求和保障服务安全 |
 
 ### 1.3 我们不收集的信息
 
@@ -77,7 +77,7 @@ XMouse 不会记录或上传以下内容。
 | **阿里云号码认证服务** | 发送和核验短信验证码 | 手机号、短信验证码 | [阿里云隐私政策](https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud201902141711_54837.html) |
 | **阿里云 RDS PostgreSQL** | 存储账号、会员及订单记录 | 手机号、登录时间、会员状态和订单信息 | [阿里云隐私政策](https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud201902141711_54837.html) |
 | **Render** | 托管登录、会员和订单服务 | 处理请求所需的手机号、验证码、会员及订单信息 | [Render 隐私政策](https://render.com/privacy) |
-| **GitHub Pages** | 托管官网、样式文件、更新清单和安装包 | IP 地址、请求路径和客户端版本等网络请求信息 | [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
+| **GitHub Pages** | 托管官网、样式文件、联系二维码、更新清单和安装包 | IP 地址、请求路径和客户端版本等网络请求信息 | [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) |
 
 ---
 
